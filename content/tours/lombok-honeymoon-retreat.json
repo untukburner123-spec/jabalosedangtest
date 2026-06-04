@@ -1,0 +1,44 @@
+{
+  "name": "Lombok Honeymoon Retreat",
+  "price": "Mulai Rp 5.350.000",
+  "duration": "4 Hari 3 Malam",
+  "thumbnail": "/assets/images/uploads/tour-lombok-retreat.jpg",
+  "gallery": [
+    "/assets/images/uploads/tour-lombok-retreat.jpg",
+    "/assets/images/uploads/gallery-resort-suite.jpg",
+    "/assets/images/uploads/gallery-sunset-villa.jpg"
+  ],
+  "short_description": "Paket honeymoon tenang di Lombok dengan resort pilihan, private beach moment, dan itinerary romantis.",
+  "long_description": "Lombok Honeymoon Retreat dibuat untuk pasangan yang menginginkan perjalanan santai, romantis, dan privat. Program dapat disesuaikan dengan preferensi pasangan, termasuk dinner setup, aktivitas pantai, atau eksplorasi pulau kecil.",
+  "facilities": [
+    "Private transport",
+    "Resort pilihan",
+    "Honeymoon room setup",
+    "Private dinner arrangement",
+    "Local host",
+    "Konsultasi itinerary"
+  ],
+  "itinerary": [
+    {
+      "day": "Hari 1",
+      "title": "Arrival and Romantic Setup",
+      "description": "Penjemputan, check-in resort, dan honeymoon room setup."
+    },
+    {
+      "day": "Hari 2",
+      "title": "Beach Leisure and Sunset",
+      "description": "Eksplor pantai pilihan dan waktu santai untuk menikmati sunset."
+    },
+    {
+      "day": "Hari 3",
+      "title": "Island Escape",
+      "description": "Opsi island hopping, snorkeling ringan, atau spa couple."
+    },
+    {
+      "day": "Hari 4",
+      "title": "Departure",
+      "description": "Checkout dan pengantaran menuju bandara."
+    }
+  ],
+  "featured": false
+}

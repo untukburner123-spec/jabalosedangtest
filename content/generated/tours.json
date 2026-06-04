@@ -1,0 +1,135 @@
+[
+  {
+    "id": "bali-luxury-escape",
+    "slug": "bali-luxury-escape",
+    "name": "Bali Luxury Escape",
+    "price": "Mulai Rp 4.750.000",
+    "duration": "4 Hari 3 Malam",
+    "thumbnail": "/assets/images/uploads/tour-bali-luxury.jpg",
+    "gallery": [
+      "/assets/images/uploads/tour-bali-luxury.jpg",
+      "/assets/images/uploads/gallery-temple-morning.jpg",
+      "/assets/images/uploads/gallery-beach-dinner.jpg"
+    ],
+    "short_description": "Liburan premium di Bali dengan private transport, resort pilihan, sunset dinner, dan pengalaman budaya yang elegan.",
+    "long_description": "Paket Bali Luxury Escape dirancang untuk tamu yang ingin menikmati Bali dengan ritme nyaman dan layanan personal. Perjalanan mencakup kunjungan destinasi ikonik, pengalaman kuliner, waktu santai di resort, dan opsi aktivitas tambahan sesuai preferensi.",
+    "facilities": [
+      "Private transport ber-AC",
+      "Hotel atau villa pilihan",
+      "Driver dan local host",
+      "Tiket destinasi sesuai itinerary",
+      "Dokumentasi basic",
+      "Konsultasi itinerary sebelum berangkat"
+    ],
+    "itinerary": [
+      {
+        "day": "Hari 1",
+        "title": "Arrival and Resort Check-in",
+        "description": "Penjemputan di bandara, check-in, dan free time untuk menikmati fasilitas resort."
+      },
+      {
+        "day": "Hari 2",
+        "title": "Temple, Culture, and Sunset",
+        "description": "Kunjungan ke pura pilihan, pengalaman budaya, lalu sunset dinner di area pantai."
+      },
+      {
+        "day": "Hari 3",
+        "title": "Private Leisure Day",
+        "description": "Hari santai dengan opsi beach club, spa, atau aktivitas adventure ringan."
+      },
+      {
+        "day": "Hari 4",
+        "title": "Departure",
+        "description": "Sarapan, checkout, dan pengantaran menuju bandara."
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "komodo-private-sailing",
+    "slug": "komodo-private-sailing",
+    "name": "Komodo Private Sailing",
+    "price": "Mulai Rp 8.900.000",
+    "duration": "3 Hari 2 Malam",
+    "thumbnail": "/assets/images/uploads/tour-komodo-sailing.jpg",
+    "gallery": [
+      "/assets/images/uploads/tour-komodo-sailing.jpg",
+      "/assets/images/uploads/gallery-private-yacht.jpg",
+      "/assets/images/uploads/gallery-diving-escape.jpg"
+    ],
+    "short_description": "Private sailing eksklusif di Labuan Bajo dengan kapal nyaman, sunrise view, snorkeling, dan island hopping.",
+    "long_description": "Komodo Private Sailing cocok untuk pasangan, keluarga, atau grup kecil yang ingin mengeksplor Labuan Bajo secara privat. Itinerary dapat menyesuaikan cuaca dan preferensi tamu, dengan fokus pada kenyamanan dan pengalaman laut yang berkesan.",
+    "facilities": [
+      "Private boat sesuai kapasitas",
+      "Cabin menginap di kapal",
+      "Makan selama sailing",
+      "Peralatan snorkeling",
+      "Local guide",
+      "Dokumentasi basic"
+    ],
+    "itinerary": [
+      {
+        "day": "Hari 1",
+        "title": "Harbor Meet-up and Sunset Point",
+        "description": "Bertemu di pelabuhan, boarding kapal, sailing menuju pulau pertama, dan menikmati sunset."
+      },
+      {
+        "day": "Hari 2",
+        "title": "Padar, Komodo, and Snorkeling",
+        "description": "Sunrise trekking, kunjungan habitat komodo dengan guide, lalu snorkeling di spot pilihan."
+      },
+      {
+        "day": "Hari 3",
+        "title": "Island Hopping and Return",
+        "description": "Kunjungan pulau terakhir, makan siang di kapal, lalu kembali ke pelabuhan."
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "lombok-honeymoon-retreat",
+    "slug": "lombok-honeymoon-retreat",
+    "name": "Lombok Honeymoon Retreat",
+    "price": "Mulai Rp 5.350.000",
+    "duration": "4 Hari 3 Malam",
+    "thumbnail": "/assets/images/uploads/tour-lombok-retreat.jpg",
+    "gallery": [
+      "/assets/images/uploads/tour-lombok-retreat.jpg",
+      "/assets/images/uploads/gallery-resort-suite.jpg",
+      "/assets/images/uploads/gallery-sunset-villa.jpg"
+    ],
+    "short_description": "Paket honeymoon tenang di Lombok dengan resort pilihan, private beach moment, dan itinerary romantis.",
+    "long_description": "Lombok Honeymoon Retreat dibuat untuk pasangan yang menginginkan perjalanan santai, romantis, dan privat. Program dapat disesuaikan dengan preferensi pasangan, termasuk dinner setup, aktivitas pantai, atau eksplorasi pulau kecil.",
+    "facilities": [
+      "Private transport",
+      "Resort pilihan",
+      "Honeymoon room setup",
+      "Private dinner arrangement",
+      "Local host",
+      "Konsultasi itinerary"
+    ],
+    "itinerary": [
+      {
+        "day": "Hari 1",
+        "title": "Arrival and Romantic Setup",
+        "description": "Penjemputan, check-in resort, dan honeymoon room setup."
+      },
+      {
+        "day": "Hari 2",
+        "title": "Beach Leisure and Sunset",
+        "description": "Eksplor pantai pilihan dan waktu santai untuk menikmati sunset."
+      },
+      {
+        "day": "Hari 3",
+        "title": "Island Escape",
+        "description": "Opsi island hopping, snorkeling ringan, atau spa couple."
+      },
+      {
+        "day": "Hari 4",
+        "title": "Departure",
+        "description": "Checkout dan pengantaran menuju bandara."
+      }
+    ],
+    "featured": false
+  }
+]

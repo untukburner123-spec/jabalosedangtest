@@ -1,0 +1,39 @@
+{
+  "name": "Komodo Private Sailing",
+  "price": "Mulai Rp 8.900.000",
+  "duration": "3 Hari 2 Malam",
+  "thumbnail": "/assets/images/uploads/tour-komodo-sailing.jpg",
+  "gallery": [
+    "/assets/images/uploads/tour-komodo-sailing.jpg",
+    "/assets/images/uploads/gallery-private-yacht.jpg",
+    "/assets/images/uploads/gallery-diving-escape.jpg"
+  ],
+  "short_description": "Private sailing eksklusif di Labuan Bajo dengan kapal nyaman, sunrise view, snorkeling, dan island hopping.",
+  "long_description": "Komodo Private Sailing cocok untuk pasangan, keluarga, atau grup kecil yang ingin mengeksplor Labuan Bajo secara privat. Itinerary dapat menyesuaikan cuaca dan preferensi tamu, dengan fokus pada kenyamanan dan pengalaman laut yang berkesan.",
+  "facilities": [
+    "Private boat sesuai kapasitas",
+    "Cabin menginap di kapal",
+    "Makan selama sailing",
+    "Peralatan snorkeling",
+    "Local guide",
+    "Dokumentasi basic"
+  ],
+  "itinerary": [
+    {
+      "day": "Hari 1",
+      "title": "Harbor Meet-up and Sunset Point",
+      "description": "Bertemu di pelabuhan, boarding kapal, sailing menuju pulau pertama, dan menikmati sunset."
+    },
+    {
+      "day": "Hari 2",
+      "title": "Padar, Komodo, and Snorkeling",
+      "description": "Sunrise trekking, kunjungan habitat komodo dengan guide, lalu snorkeling di spot pilihan."
+    },
+    {
+      "day": "Hari 3",
+      "title": "Island Hopping and Return",
+      "description": "Kunjungan pulau terakhir, makan siang di kapal, lalu kembali ke pelabuhan."
+    }
+  ],
+  "featured": true
+}

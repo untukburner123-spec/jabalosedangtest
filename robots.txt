@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jabalo-escape.netlify.app/sitemap.xml

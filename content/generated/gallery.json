@@ -1,0 +1,50 @@
+[
+  {
+    "id": "beach-dinner",
+    "slug": "beach-dinner",
+    "title": "Beach Dinner",
+    "image": "/assets/images/uploads/gallery-beach-dinner.jpg",
+    "alt": "Dinner romantis di pantai dengan sentuhan luxury",
+    "category": "Dining"
+  },
+  {
+    "id": "diving-escape",
+    "slug": "diving-escape",
+    "title": "Diving Escape",
+    "image": "/assets/images/uploads/gallery-diving-escape.jpg",
+    "alt": "Pengalaman laut dan snorkeling di perairan Indonesia",
+    "category": "Adventure"
+  },
+  {
+    "id": "private-yacht",
+    "slug": "private-yacht",
+    "title": "Private Yacht",
+    "image": "/assets/images/uploads/gallery-private-yacht.jpg",
+    "alt": "Kapal private untuk pengalaman sailing premium",
+    "category": "Sailing"
+  },
+  {
+    "id": "resort-suite",
+    "slug": "resort-suite",
+    "title": "Resort Suite",
+    "image": "/assets/images/uploads/gallery-resort-suite.jpg",
+    "alt": "Suite resort premium untuk liburan nyaman",
+    "category": "Stay"
+  },
+  {
+    "id": "sunset-villa",
+    "slug": "sunset-villa",
+    "title": "Sunset Villa",
+    "image": "/assets/images/uploads/gallery-sunset-villa.jpg",
+    "alt": "Villa private dengan suasana sunset tropis",
+    "category": "Resort"
+  },
+  {
+    "id": "temple-morning",
+    "slug": "temple-morning",
+    "title": "Temple Morning",
+    "image": "/assets/images/uploads/gallery-temple-morning.jpg",
+    "alt": "Pagi yang tenang di destinasi budaya Bali",
+    "category": "Culture"
+  }
+]

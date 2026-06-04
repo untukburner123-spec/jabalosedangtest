@@ -1,0 +1,20 @@
+{
+  "name": "jabalo-escape",
+  "version": "1.0.0",
+  "description": "Website Tour & Travel premium Jabalo Escape dengan Decap CMS, Netlify Identity, dan Git Gateway.",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-content.js",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "travel",
+    "tour",
+    "decap-cms",
+    "netlify",
+    "static-site"
+  ],
+  "author": "Jabalo Escape",
+  "license": "MIT",
+  "devDependencies": {}
+}

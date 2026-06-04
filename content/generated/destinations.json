@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bali",
+    "slug": "bali",
+    "name": "Bali",
+    "thumbnail": "/assets/images/uploads/destination-bali.jpg",
+    "description": "Destinasi premium dengan perpaduan budaya, pantai, resort, kuliner, dan pengalaman sunset yang selalu berkesan.",
+    "google_maps": "https://maps.google.com/?q=Bali%20Indonesia"
+  },
+  {
+    "id": "labuan-bajo",
+    "slug": "labuan-bajo",
+    "name": "Labuan Bajo",
+    "thumbnail": "/assets/images/uploads/destination-labuan-bajo.jpg",
+    "description": "Gerbang menuju Komodo National Park, private sailing, snorkeling, island hopping, dan panorama laut kelas dunia.",
+    "google_maps": "https://maps.google.com/?q=Labuan%20Bajo%20Indonesia"
+  },
+  {
+    "id": "lombok",
+    "slug": "lombok",
+    "name": "Lombok",
+    "thumbnail": "/assets/images/uploads/destination-lombok.jpg",
+    "description": "Pilihan ideal untuk honeymoon, pantai tenang, resort privat, dan perjalanan santai dengan suasana tropis elegan.",
+    "google_maps": "https://maps.google.com/?q=Lombok%20Indonesia"
+  }
+]

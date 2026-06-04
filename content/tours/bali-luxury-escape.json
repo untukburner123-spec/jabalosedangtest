@@ -1,0 +1,44 @@
+{
+  "name": "Bali Luxury Escape",
+  "price": "Mulai Rp 4.750.000",
+  "duration": "4 Hari 3 Malam",
+  "thumbnail": "/assets/images/uploads/tour-bali-luxury.jpg",
+  "gallery": [
+    "/assets/images/uploads/tour-bali-luxury.jpg",
+    "/assets/images/uploads/gallery-temple-morning.jpg",
+    "/assets/images/uploads/gallery-beach-dinner.jpg"
+  ],
+  "short_description": "Liburan premium di Bali dengan private transport, resort pilihan, sunset dinner, dan pengalaman budaya yang elegan.",
+  "long_description": "Paket Bali Luxury Escape dirancang untuk tamu yang ingin menikmati Bali dengan ritme nyaman dan layanan personal. Perjalanan mencakup kunjungan destinasi ikonik, pengalaman kuliner, waktu santai di resort, dan opsi aktivitas tambahan sesuai preferensi.",
+  "facilities": [
+    "Private transport ber-AC",
+    "Hotel atau villa pilihan",
+    "Driver dan local host",
+    "Tiket destinasi sesuai itinerary",
+    "Dokumentasi basic",
+    "Konsultasi itinerary sebelum berangkat"
+  ],
+  "itinerary": [
+    {
+      "day": "Hari 1",
+      "title": "Arrival and Resort Check-in",
+      "description": "Penjemputan di bandara, check-in, dan free time untuk menikmati fasilitas resort."
+    },
+    {
+      "day": "Hari 2",
+      "title": "Temple, Culture, and Sunset",
+      "description": "Kunjungan ke pura pilihan, pengalaman budaya, lalu sunset dinner di area pantai."
+    },
+    {
+      "day": "Hari 3",
+      "title": "Private Leisure Day",
+      "description": "Hari santai dengan opsi beach club, spa, atau aktivitas adventure ringan."
+    },
+    {
+      "day": "Hari 4",
+      "title": "Departure",
+      "description": "Sarapan, checkout, dan pengantaran menuju bandara."
+    }
+  ],
+  "featured": true
+}
